@@ -127,7 +127,3 @@ Copy-Item "$HOME\npm\node_modules\@openai\codex" "$HOME\npm\node_modules\@openai
 ## License
 
 MIT
-
-## Rabbit APK research
-
-- [Xingchen Rabbit v1.16.0 APK teardown and armor research](docs/RABBIT-APK-RESEARCH.md)
